@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Registration Portal</title>
+</head>
+
+<body bgcolor="#F8F0E5" text="#6B3E32">
+
+    <!-- Header -->
+    <header>
+        <center>
+            <h1>CHITKARA UNIVERSITY</h1>
+            <font color="#B85C38">
+                <h2>STUDENT REGISTRATION PORTAL</h2>
+            </font>
+            <p>Your University Journey Starts Here!</p>
+        </center>
+    </header>
+
+    <hr color="#8A6F50">
+
+    <center>
+        <h2>STUDENT ENROLLMENT FORM</h2>
+        <p>Please fill in your details carefully.</p>
+    </center>
+
+    <form action="#" method="post">
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend><b>1. Personal Information</b></legend>
+
+            <label>Full Name:</label><br>
+            <input type="text" name="fullname"
+                   placeholder="Enter your full name"
+                   minlength="3" maxlength="40"
+                   pattern="[A-Za-z ]+"
+                   title="Enter 3 to 40 letters only"
+                   required>
+            <br><br>
+
+            <label>Roll Number:</label><br>
+            <input type="text" name="rollnumber"
+                   placeholder="Enter your roll number"
+                   minlength="5" maxlength="15"
+                   required>
+            <br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob"
+                   min="2000-01-01"
+                   max="2010-12-31"
+                   required>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Academic Information -->
+        <fieldset>
+            <legend><b>2. Academic Information</b></legend>
+
+            <label>Course:</label><br>
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option>B.Tech</option>
+                <option>BBA</option>
+                <option>BCA</option>
+                <option>MBA</option>
+                <option>MCA</option>
+            </select>
+            <br><br>
+
+            <label>Branch:</label><br>
+            <select name="branch" required>
+                <option value="">Select Branch</option>
+                <option>Computer Science and Engineering</option>
+                <option>Computer Science - AI and ML</option>
+                <option>Information Technology</option>
+                <option>Electronics and Communication</option>
+            </select>
+            <br><br>
+
+            <label>Previous School/College:</label><br>
+            <input type="text" name="previousschool"
+                   placeholder="Enter institution name"
+                   minlength="3" maxlength="60">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Contact Information -->
+        <fieldset>
+            <legend><b>3. Contact Information</b></legend>
+
+            <label>Email Address:</label><br>
+            <input type="email" name="email"
+                   placeholder="example@gmail.com"
+                   maxlength="50" required>
+            <br><br>
+
+            <label>Mobile Number:</label><br>
+            <input type="tel" name="mobile"
+                   placeholder="Enter 10-digit mobile number"
+                   pattern="[0-9]{10}"
+                   maxlength="10"
+                   title="Enter exactly 10 digits"
+                   required>
+            <br><br>
+
+            <label>Complete Address:</label><br>
+            <textarea name="address" rows="3" cols="35"
+                      minlength="10" maxlength="150"
+                      placeholder="Enter your address"
+                      required></textarea>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Skills and Interests -->
+        <fieldset>
+            <legend><b>4. Skills and Interests</b></legend>
+
+            <p><b>Select your areas of interest:</b></p>
+
+            <input type="checkbox" name="interest" value="Programming">
+            Programming<br>
+
+            <input type="checkbox" name="interest" value="Web Development">
+            Web Development<br>
+
+            <input type="checkbox" name="interest" value="Artificial Intelligence">
+            Artificial Intelligence<br>
+
+            <input type="checkbox" name="interest" value="Sports">
+            Sports<br>
+
+            <input type="checkbox" name="interest" value="Music and Dance">
+            Music and Dance<br><br>
+
+            <label>Tell us about yourself:</label><br>
+            <textarea name="about" rows="4" cols="40"
+                      minlength="10" maxlength="200"
+                      placeholder="Write about your hobbies and interests"></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Account Information -->
+        <fieldset>
+            <legend><b>5. Create Your Account</b></legend>
+
+            <label>Username:</label><br>
+            <input type="text" name="username"
+                   placeholder="Create a username"
+                   minlength="5" maxlength="15"
+                   pattern="[A-Za-z0-9]+"
+                   title="Use 5 to 15 letters or numbers"
+                   required>
+            <br><br>
+
+            <label>Password:</label><br>
+            <input type="password" name="password"
+                   placeholder="Create a password"
+                   minlength="8" maxlength="20"
+                   required>
+            <br><br>
+
+            <label>Confirm Password:</label><br>
+            <input type="password" name="confirm_password"
+                   placeholder="Re-enter your password"
+                   minlength="8" maxlength="20"
+                   required>
+            <br><br>
+
+            <input type="checkbox" name="declaration"
+                   value="accepted" required>
+            I confirm that the information provided is correct.
+
+        </fieldset>
+
+        <br>
+
+        <!-- Form Buttons -->
+        <center>
+            <input type="submit" value="SUBMIT REGISTRATION">
+            &nbsp;&nbsp;
+            <input type="reset" value="RESET FORM">
+        </center>
+
+    </form>
+
+    <br>
+    <hr color="#8A6F50">
+
+    <!-- Footer -->
+    <footer>
+        <center>
+            <h3>CHITKARA UNIVERSITY</h3>
+            <font color="#B85C38">
+                <h3>LEARN. GROW. ACHIEVE.</h3>
+            </font>
+            <small>&copy; 2026 Chitkara Student Portal</small>
+        </center>
+    </footer>
+
+</body>
+</html>
