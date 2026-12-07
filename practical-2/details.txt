@@ -1,0 +1,41 @@
+PRACTICAL: Create a Personal Profile Webpage Using HTML
+
+Name: Aastha Garg
+Course: B.Tech CSE
+University: Chitkara University, Punjab
+
+Objective:
+To create a personal profile webpage using basic HTML tags and elements.
+
+Description:
+A personal profile webpage was developed using HTML. The webpage contains personal information, career goals, contact details, and useful links. Different HTML elements such as headings, paragraphs, lists, links, sections, header, and footer were used to organize the content.
+
+Features Included:
+1. Main heading displaying the student's name.
+2. Subtitle showing the course and profession.
+3. Personal introduction in the About Me section.
+4. Ordered list displaying career goals.
+5. Email link using the mailto attribute.
+6. University website link using the anchor tag.
+7. Footer section with copyright information.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- title
+- body
+- header
+- section
+- h1, h2, h3
+- p
+- b, strong, i
+- ol, li
+- a
+- footer
+
+Output:
+The webpage successfully displays the personal profile of the student with proper formatting and navigation links.
+
+Conclusion:
+The practical helped in understanding the basic structure of an HTML document and the use of common HTML tags for creating a simple personal profile webpage.
