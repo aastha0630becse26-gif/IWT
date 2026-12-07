@@ -1,0 +1,22 @@
+PRACTICAL: Create a College Event Webpage Using HTML Multimedia Elements
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To design and develop a college event webpage using HTML multimedia elements, tables, images, audio, video, colors, and hyperlinks.
+
+Description:
+A webpage named "Freshers Fiesta 2026" was created for Chitkara University. The webpage presents information about the freshers' event, including event details, image gallery, music section, video section, and university information. Various HTML elements were used to create an attractive and interactive webpage.
+
+Features Included:
+1. Event header with title and welcome message.
+2. Navigation menu for easy access to different sections.
+3. About Event section containing event information.
+4. Event details displayed in a table.
+5. Image gallery showing event activities and celebrations.
+6. Audio player for party music.
+7. Video player for event highlights.
+8. Colored backgrounds and text for better appearance.
+9. Hyperlinks for navigation and university website
