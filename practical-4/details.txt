@@ -1,0 +1,54 @@
+PRACTICAL: Create a Course Information Portal Using HTML Lists, Tables and Hyperlinks
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a Course Information Portal using HTML and demonstrate the use of ordered lists, unordered lists, nested lists, tables, hyperlinks, and semantic elements.
+
+Description:
+A Course Information Portal webpage was developed for B.Tech Computer Science and Engineering students. The webpage provides course details, semester subjects, course overview, and learning resources. Various HTML elements were used to organize and present information in a structured format.
+
+Features Included:
+1. Header section displaying course and university information.
+2. Navigation menu with internal links for easy navigation.
+3. About Course section describing the B.Tech CSE programme.
+4. Ordered list of semester subjects.
+5. Nested unordered lists showing topics covered in each subject.
+6. Table displaying subject names and their main focus areas.
+7. External hyperlinks to educational websites and university resources.
+8. Footer section with additional navigation.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- nav
+- section
+- footer
+- h1, h2
+- p
+- ol, ul, li
+- table, tr, th, td
+- a
+- hr
+
+Concepts Demonstrated:
+• Ordered Lists
+• Unordered Lists
+• Nested Lists
+• Tables
+• Internal Hyperlinks
+• External Hyperlinks
+• Semantic HTML Structure
+
+Output:
+The webpage successfully displays course information, subject details, a course overview table, and useful learning resources in a clear and organized manner.
+
+Conclusion:
+This practical helped in understanding the use of HTML lists, tables, hyperlinks, and semantic elements for creating informative and well-structured webpages. It also provided experience in organizing educational content effectively.
