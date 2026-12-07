@@ -1,0 +1,25 @@
+PRACTICAL: Develop a Student Registration Form with HTML Form Validation
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a Student Registration Form using HTML and implement client-side form validation using various input attributes.
+
+Description:
+A Student Registration Portal was developed for Chitkara University using HTML form elements and validation attributes. The form collects personal, academic, contact, interest, and account information from students. Validation techniques were applied to ensure that users enter correct and complete information before submitting the form.
+
+Features Included:
+1. Student registration interface with organized sections.
+2. Personal Information section with name, roll number, date of birth, and gender.
+3. Academic Information section with course and branch selection.
+4. Contact Information section with email, mobile number, and address.
+5. Skills and Interests section using checkboxes and text areas.
+6. Account creation section with username and password fields.
+7. Form validation using required fields and input restrictions.
+8. Submit and Reset buttons for form management.
+9. Fieldsets and legends for proper grouping of related data.
+10. User-friendly placeholders and validation messages.
+
+Validation Attributes Used
