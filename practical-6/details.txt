@@ -1,0 +1,23 @@
+PRACTICAL: Design a Student Registration Form Using HTML Form Elements
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create an online Student Registration Form using various HTML form elements for collecting user information.
+
+Description:
+A Student Registration Portal was developed for Chitkara University using HTML. The form allows students to enter personal, academic, contact, and account details. Various input controls were used to collect and validate information efficiently.
+
+Features Included:
+1. University header with registration portal information.
+2. Personal Information section for student details.
+3. Academic Information section for course and branch selection.
+4. Contact Information section for email, mobile number, and address.
+5. Skills and Interests section using checkboxes.
+6. Text areas for self-introduction and address.
+7. Account creation section with username and password fields.
+8. Submit and Reset buttons for form handling.
+9. Fieldsets and legends for proper organization of form sections.
+10. Attractive color scheme using HTML attributes
