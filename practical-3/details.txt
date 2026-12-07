@@ -1,0 +1,53 @@
+PRACTICAL: Create a Department Webpage Using HTML5 Semantic Elements
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a departmental webpage using HTML5 semantic elements and structure the content in a meaningful and organized manner.
+
+Description:
+A webpage for the Computer Science and Engineering Department of Chitkara University was developed using HTML5 semantic tags. The webpage provides information about the department, courses offered, facilities available, student activities, and contact information.
+
+Semantic Elements Used:
+1. <header> - Displays department name and introductory information.
+2. <nav> - Provides navigation links to different sections of the webpage.
+3. <main> - Contains the primary content of the webpage.
+4. <section> - Organizes content into logical sections.
+5. <article> - Contains independent pieces of information about courses and facilities.
+6. <aside> - Displays additional information related to student activities.
+7. <footer> - Contains contact details and copyright information.
+
+Features Included:
+• Department introduction section.
+• Information about the B.Tech CSE programme.
+• Facilities such as computer labs and library.
+• Student activities and technical events.
+• Navigation menu for easy access to sections.
+• Contact information and official university website link.
+
+HTML Tags Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- nav
+- main
+- section
+- article
+- aside
+- footer
+- h1, h2, h3
+- p
+- a
+- hr
+
+Output:
+The webpage successfully displays information about the Computer Science and Engineering Department using proper HTML5 semantic structure.
+
+Conclusion:
+This practical helped in understanding HTML5 semantic elements and their importance in creating well-structured, readable, and organized webpages.
