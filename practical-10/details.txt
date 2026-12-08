@@ -1,0 +1,106 @@
+PRACTICAL: Develop an Accessible Student Life Portal Using HTML5 Semantic Elements
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create an accessible and user-friendly Student Life Portal using HTML5 semantic elements, forms, tables, navigation menus, multimedia content, and accessibility features.
+
+Description:
+A Student Life Portal was developed for Chitkara University to provide students with easy access to academic information, attendance records, campus events, personal profiles, hostel services, gate pass applications, and support resources. The webpage uses semantic HTML5 elements and accessibility features to improve usability and navigation for all users.
+
+Features Included:
+1. University dashboard with student information.
+2. Navigation menu linking all major sections.
+3. Attendance overview with subject-wise records.
+4. Academic information and faculty details.
+5. Campus events and activity schedule.
+6. Student profile section with personal information.
+7. Hostel guidelines and regulations.
+8. Online gate pass application form.
+9. Student support and help desk information.
+10. Accessible navigation using skip links and ARIA attributes.
+
+Accessibility Features Used:
+• Skip Navigation Link
+• ARIA Labels
+• ARIA Labelledby
+• Table Captions
+• Figure and Figcaption
+• Proper Form Labels
+• Semantic HTML5 Elements
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- nav
+- main
+- section
+- footer
+- table
+- caption
+- thead
+- tbody
+- tr
+- th
+- td
+- form
+- fieldset
+- legend
+- input
+- textarea
+- select
+- option
+- button
+- figure
+- figcaption
+- ul
+- li
+- a
+- img
+- h1, h2, h3
+- p
+- hr
+
+Form Controls Used:
+• Text Input
+• Date Input
+• Time Input
+• Telephone Input
+• Select Menu
+• Text Area
+• Checkbox
+• Submit Button
+• Reset Button
+
+Concepts Demonstrated:
+• HTML5 Semantic Elements
+• Web Accessibility
+• ARIA Attributes
+• Data Presentation Using Tables
+• Form Design and Validation
+• Navigation Systems
+• Student Portal Development
+• Responsive Information Organization
+
+Portal Modules:
+1. Student Overview Dashboard
+2. Attendance Management
+3. Academic Information
+4. Campus Events
+5. Student Profile
+6. Hostel Information
+7. Gate Pass Application System
+8. Student Help and Support
+
+Output:
+The webpage successfully displays a complete Student Life Portal that allows students to access academic records, attendance data, event schedules, profile details, hostel services, and support information through a well-structured and accessible interface.
+
+Conclusion:
+This practical helped in understanding HTML5 semantic elements, accessibility standards, ARIA attributes, data organization, and form creation. It demonstrated how accessible web interfaces can improve user experience and make digital services easier to use for all students.
