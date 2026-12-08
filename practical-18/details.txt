@@ -1,0 +1,91 @@
+PRACTICAL: Develop a Responsive Plant Store Website Using Bootstrap Components
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive plant store website using Bootstrap 5 components such as Navbar, Grid System, Cards, Buttons, and Containers.
+
+Description:
+A plant-themed website named "The Urban Jungle" was developed using HTML, CSS, and Bootstrap 5. The website showcases a collection of indoor plants using responsive Bootstrap components. Custom styling was applied along with Bootstrap utilities to create a modern, mobile-friendly user interface.
+
+Features Included:
+1. Responsive Bootstrap navigation bar.
+2. Attractive hero section with call-to-action button.
+3. Plant collection displayed using Bootstrap cards.
+4. Responsive grid layout for different screen sizes.
+5. Custom themed buttons with hover effects.
+6. Mobile-friendly design.
+7. Image cards with plant information.
+8. Container-based layout for proper spacing.
+9. Footer section with branding information.
+10. Bootstrap utility classes for alignment and spacing.
+
+Bootstrap Components Used:
+• Navbar
+• Container
+• Grid System (Row and Columns)
+• Cards
+• Buttons
+• Typography Utilities
+• Spacing Utilities
+
+Bootstrap Classes Used:
+• navbar
+• navbar-expand-lg
+• navbar-brand
+• navbar-nav
+• nav-link
+• container
+• row
+• col-md-4
+• col-sm-6
+• card
+• card-body
+• card-title
+• card-text
+• btn
+• text-center
+• fw-bold
+• my-5
+• mt-5
+• p-4
+• g-4
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- link
+- style
+- body
+- nav
+- section
+- div
+- img
+- h1
+- h2
+- h5
+- p
+- a
+- button
+- footer
+- script
+
+Concepts Demonstrated:
+• Bootstrap Framework
+• Responsive Web Design
+• Grid Layout System
+• Card Components
+• Navigation Bar Design
+• Custom Button Styling
+• Image Handling
+• Typography Utilities
+• Layout Management
+
+Output:
+The webpage successfully displays a responsive plant store website featuring a navigation bar, hero section, plant collection cards, and footer. The layout automatically adjusts for desktops, tablets, and mobile devices using Bootstrap's responsive grid system.
+
+Conclusion:
+This practical helped in understanding the implementation of Bootstrap components and responsive design techniques. It demonstrated how Bootstrap can be used to quickly build attractive, structured, and mobile-friendly webpages with minimal custom CSS.
