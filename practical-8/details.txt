@@ -1,0 +1,77 @@
+PRACTICAL: Develop an SEO-Friendly Course Information Portal Using HTML Meta Tags and Semantic Elements
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create an informative course portal webpage using HTML semantic elements, meta tags, images, tables, lists, internal navigation, and SEO techniques.
+
+Description:
+A Course Information Portal was developed for the Digital Transformation & Product Management certification course offered through Coursera for Chitkara University students. The webpage provides complete information about the course including overview, important dates, course modules, submission guidelines, and student details. SEO meta tags were also added to improve discoverability and search engine indexing.
+
+Features Included:
+1. Header section displaying course and student information.
+2. Navigation menu with internal links for easy page navigation.
+3. Course overview section describing course objectives and learning outcomes.
+4. Image integration for visual representation of the course partner.
+5. Course schedule and important dates displayed using tables.
+6. Ordered list of course modules and topics.
+7. Submission guidelines section for certificate submission instructions.
+8. Footer section with course and student details.
+9. SEO meta tags for better search engine optimization.
+10. Favicon integration for browser tab identification.
+
+SEO Elements Used:
+• Description Meta Tag
+• Keywords Meta Tag
+• Author Meta Tag
+• Robots Meta Tag
+• Page Title
+• Favicon
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- link
+- body
+- header
+- nav
+- main
+- section
+- aside
+- footer
+- table
+- thead
+- tbody
+- tr
+- th
+- td
+- ol
+- li
+- img
+- a
+- blockquote
+- h1, h2, h3
+- p
+- small
+- hr
+
+Concepts Demonstrated:
+• Search Engine Optimization (SEO)
+• Meta Tags
+• Favicon Integration
+• Semantic HTML
+• Internal Navigation
+• Tables and Lists
+• Image Embedding
+• Structured Content Presentation
+
+Output:
+The webpage successfully displays complete information about the Digital Transformation & Product Management course, including schedules, modules, guidelines, and student details in a well-organized and SEO-friendly format.
+
+Conclusion:
+This practical helped in understanding the use of SEO meta tags, semantic HTML elements, navigation links, images, tables, and structured content organization. It also demonstrated how web pages can be optimized for better visibility and user experience.
