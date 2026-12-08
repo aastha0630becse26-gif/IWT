@@ -1,0 +1,88 @@
+PRACTICAL: Create a Travel Website Using Inline, Internal, and External CSS Concepts
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To design and develop a responsive travel website using CSS styling techniques including inline CSS, internal CSS, selectors, colors, typography, pseudo-classes, media queries, and responsive design principles.
+
+Description:
+A travel website named "Wanderly" was developed using HTML and CSS. The website showcases travel destinations, travel experiences, and newsletter subscription functionality. Different CSS techniques were implemented to improve the visual appearance, responsiveness, and user experience of the website.
+
+Features Included:
+1. Attractive homepage with hero section.
+2. Navigation bar with hover effects.
+3. Popular travel destinations displayed using cards.
+4. Travel experiences section.
+5. Newsletter subscription form.
+6. Responsive design using media queries.
+7. Interactive buttons and hover effects.
+8. Proper typography and color palette.
+9. Footer containing contact information.
+10. Mobile-friendly layout.
+
+CSS Types Used:
+• Inline CSS
+• Internal CSS
+
+CSS Selectors Used:
+• Universal Selector (*)
+• Element Selector
+• Class Selector (.class)
+• ID Selector (#id)
+• Group Selector
+• Descendant Selector
+• Pseudo-class Selector (:hover)
+• Pseudo-class Selector (:focus)
+
+CSS Properties Used:
+• background-color
+• color
+• font-family
+• font-size
+• padding
+• margin
+• border
+• border-radius
+• width
+• display
+• flex
+• gap
+• text-align
+• line-height
+• cursor
+• box-sizing
+
+HTML Elements Used:
+- header
+- nav
+- main
+- section
+- article
+- div
+- form
+- input
+- button
+- footer
+- h1, h2, h3
+- p
+- ul, li
+- a
+
+Concepts Demonstrated:
+• CSS Styling
+• Typography
+• Color Management
+• Flexbox Layout
+• Responsive Web Design
+• Hover Effects
+• Form Styling
+• Media Queries
+• Website Layout Design
+
+Output:
+The webpage successfully displays a modern travel website with destination cards, navigation menu, travel information, subscription form, and responsive design suitable for different screen sizes.
+
+Conclusion:
+This practical helped in understanding the application of CSS for webpage styling and layout design. It provided hands-on experience with selectors, colors, typography, flexbox, pseudo-classes, responsive design, and user interface development.
