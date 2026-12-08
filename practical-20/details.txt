@@ -1,0 +1,87 @@
+PRACTICAL: Develop a Responsive Student Community Website Using HTML and CSS
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive student community website using HTML and CSS that provides information about campus activities, opportunities, and student engagement.
+
+Description:
+A website named "CampusConnect" was developed using HTML and CSS. The website serves as a student community platform where students can learn about campus activities, connect with opportunities, and access contact information. The webpage uses modern layout techniques, responsive design, Flexbox, hover effects, and media queries to enhance user experience.
+
+Features Included:
+1. Attractive header section with website branding.
+2. Navigation menu with multiple sections.
+3. Hero section introducing the platform.
+4. About section explaining the purpose of CampusConnect.
+5. Activity cards highlighting student opportunities.
+6. Contact section with communication details.
+7. Responsive layout for different devices.
+8. Interactive hover effects on navigation links and activity cards.
+9. Organized content sections with modern design.
+10. Footer containing website information and credits.
+
+CSS Selectors Used:
+• Universal Selector (*)
+• Element Selector (body, header, nav, section, footer)
+• Class Selector (.hero, .activities, .activity)
+• Descendant Selector (nav a, .activity h3)
+
+CSS Properties Used:
+• display: flex
+• justify-content
+• flex-wrap
+• background-color
+• color
+• padding
+• margin
+• border-radius
+• box-shadow
+• text-align
+• transition
+• transform
+• max-width
+• line-height
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- style
+- body
+- header
+- nav
+- div
+- section
+- h1
+- h2
+- h3
+- p
+- a
+- ul
+- li
+- footer
+
+Concepts Demonstrated:
+• Responsive Web Design
+• CSS Flexbox
+• Hover Effects
+• Media Queries
+• Layout Design
+• Typography
+• Color Styling
+• Student Portal Interface
+• Content Organization
+
+Responsive Features:
+• Navigation menu changes to vertical layout on smaller screens.
+• Activity cards stack vertically on mobile devices.
+• Content width adjusts automatically for better readability.
+• Text sizes adapt for smaller screen resolutions.
+
+Output:
+The webpage successfully displays a responsive student community platform featuring campus information, activities, contact details, and interactive user interface elements. The website adapts smoothly across desktop and mobile devices.
+
+Conclusion:
+This practical helped in understanding responsive web design using CSS Flexbox and Media Queries. It demonstrated how modern layout techniques, hover effects, and structured content organization can be used to create attractive and user-friendly student community websites.
