@@ -1,0 +1,103 @@
+PRACTICAL: Develop a Student Portal Using Bootstrap Navbar, Forms, Cards, and Grid System
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive Student Portal using Bootstrap 5 components such as Navbar, Forms, Buttons, Cards, Grid System, and Containers.
+
+Description:
+A student portal named "Campus Connect" was developed using HTML, CSS, and Bootstrap 5. The portal provides a platform where students can manage their profile information, access course details, and navigate through different portal sections. Bootstrap components were used to create a responsive and user-friendly interface.
+
+Features Included:
+1. Responsive Bootstrap navigation bar.
+2. Welcome section with call-to-action button.
+3. Student information form.
+4. Dropdown menu for course selection.
+5. Course cards displaying available subjects.
+6. Responsive grid layout for organizing content.
+7. Custom themed buttons with hover effects.
+8. Mobile-friendly navigation using Bootstrap collapse feature.
+9. Structured student dashboard design.
+10. Footer section with portal information.
+
+Bootstrap Components Used:
+• Navbar
+• Navbar Toggler
+• Container
+• Grid System (Rows and Columns)
+• Cards
+• Forms
+• Form Controls
+• Form Select
+• Buttons
+• Typography Utilities
+
+Bootstrap Classes Used:
+• navbar
+• navbar-expand-lg
+• navbar-dark
+• navbar-brand
+• navbar-nav
+• nav-item
+• nav-link
+• container
+• row
+• col-md-8
+• col-md-4
+• card
+• card-body
+• card-title
+• card-text
+• form-control
+• form-label
+• form-select
+• btn
+• text-center
+• fw-bold
+• my-5
+• mb-4
+• p-4
+• g-4
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- link
+- style
+- body
+- nav
+- section
+- div
+- form
+- input
+- select
+- option
+- button
+- h1
+- h2
+- h5
+- p
+- ul
+- li
+- footer
+- script
+
+Concepts Demonstrated:
+• Bootstrap Framework
+• Responsive Navigation Bar
+• Bootstrap Forms
+• Bootstrap Cards
+• Grid System
+• Responsive Design
+• User Interface Design
+• Layout Management
+• Form Handling Interface
+
+Output:
+The webpage successfully displays a responsive student portal containing a navigation bar, student information form, course cards, and footer. The layout adapts automatically to different screen sizes using Bootstrap's responsive components.
+
+Conclusion:
+This practical helped in understanding the use of Bootstrap components such as Navbar, Forms, Buttons, Cards, Grid System, and Responsive Utilities. It demonstrated how Bootstrap can be used to develop professional, structured, and mobile-friendly student portal websites efficiently.
