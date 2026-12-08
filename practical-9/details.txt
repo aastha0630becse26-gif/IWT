@@ -1,0 +1,49 @@
+PRACTICAL: Develop a Student ERP and Campus Portal Using HTML
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To design and develop a Student ERP and Campus Portal using HTML for managing academic, hostel, event, and student-related information.
+
+Description:
+A Student ERP and Campus Portal was developed for Chitkara University. The portal provides students with access to academic records, attendance details, campus events, hostel guidelines, profile information, gate pass applications, and support services. Various HTML elements such as tables, forms, lists, fieldsets, hyperlinks, buttons, and semantic elements were used to create a structured and user-friendly interface.
+
+Features Included:
+1. Student dashboard containing important notifications and updates.
+2. Academic overview with attendance records and faculty details.
+3. Campus events and activities section.
+4. Student profile displaying personal and hostel information.
+5. Hostel outing rules and regulations.
+6. Online hostel gate pass application form.
+7. Emergency contacts and help desk information.
+8. Navigation menu for quick access to portal sections.
+9. Interactive form with validation for gate pass requests.
+10. Footer section with portal information and navigation links.
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- body
+- header
+- nav
+- main
+- section
+- footer
+- table
+- tr
+- th
+- td
+- form
+- fieldset
+- legend
+- input
+- select
+- option
+- textarea
+- button
+- ul
