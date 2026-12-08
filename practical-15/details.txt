@@ -1,0 +1,82 @@
+PRACTICAL: Develop a Responsive News Portal Website Using HTML and CSS Media Queries
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive News Portal webpage using HTML and CSS that displays news articles in a structured layout and adapts to different screen sizes using media queries.
+
+Description:
+A News Portal website named "The Daily News" was developed using HTML and CSS. The webpage displays different news categories such as Technology, Sports, and Business. CSS Flexbox and Media Queries were used to ensure that the layout remains responsive and user-friendly across desktops, tablets, and mobile devices.
+
+Features Included:
+1. Attractive website header with portal branding.
+2. Navigation menu linking different news categories.
+3. News cards displaying category-wise information.
+4. Images associated with each news category.
+5. Responsive card layout for different devices.
+6. Tablet and mobile screen support using media queries.
+7. Clean and organized content presentation.
+8. User-friendly navigation system.
+9. Responsive image handling.
+10. Footer section with copyright information.
+
+CSS Properties Used:
+• width
+• height
+• padding
+• margin
+• background-color
+• color
+• display
+• flex-wrap
+• gap
+• text-align
+• box-sizing
+• font-family
+• text-decoration
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- meta
+- title
+- style
+- body
+- header
+- nav
+- div
+- img
+- h1
+- h2
+- h3
+- p
+- a
+- footer
+
+Concepts Demonstrated:
+• Responsive Web Design
+• CSS Media Queries
+• Flexbox Layout
+• Navigation Bar Design
+• Card-Based Layout
+• Image Integration
+• Mobile-Friendly Interface
+• Content Organization
+
+Media Queries Implemented:
+1. Tablet View (max-width: 900px)
+   - News cards arranged in two columns.
+
+2. Mobile View (max-width: 600px)
+   - Navigation links displayed vertically.
+   - News cards displayed in a single column.
+   - Images resized for better visibility.
+
+Output:
+The webpage successfully displays Technology, Sports, and Business news sections in a responsive layout. The design automatically adjusts according to screen size, providing a better user experience on desktops, tablets, and mobile devices.
+
+Conclusion:
+This practical helped in understanding responsive web design using CSS Media Queries and Flexbox. It demonstrated how websites can adapt to different screen sizes while maintaining proper layout, readability, and usability.
