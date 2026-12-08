@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FrameFest - College Film Festival</title>
+
+    <style>
+
+        /* General Styling */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F0E8;
+            color: #292929;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #292929;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            color: #E89B63;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #E89B63;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            background-color: #E8D9C5;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            color: #A65336;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #A65336;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #783B2A;
+        }
+
+        /* Common Sections */
+
+        section {
+            width: 90%;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #A65336;
+            margin-bottom: 25px;
+        }
+
+        /* Event Gallery */
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .event {
+            flex: 1 1 280px;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .event img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .event-content {
+            padding: 18px;
+        }
+
+        .event h3 {
+            color: #A65336;
+            margin-bottom: 10px;
+        }
+
+        .event p {
+            line-height: 1.6;
+        }
+
+        /* Event Details */
+
+        .details {
+            background-color: #E8D9C5;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #292929;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            line-height: 1.7;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .gallery {
+                flex-direction: column;
+            }
+
+            .event img {
+                height: 190px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>FrameFest</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#details">Details</a>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <div class="hero" id="home">
+
+        <h2>Every Frame Tells a Story</h2>
+
+        <p>
+            Welcome to FrameFest, our college photography
+            and film festival. Explore creativity, discover
+            new perspectives and celebrate visual storytelling.
+        </p>
+
+        <a href="#events" class="btn">Explore Events</a>
+
+    </div>
+
+    <!-- Events Section -->
+
+    <section id="events">
+
+        <h2 class="section-title">Festival Highlights</h2>
+
+        <div class="gallery">
+
+            <div class="event">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=75"
+                    alt="Photography camera"
+                    width="600"
+                    height="400"
+                    fetchpriority="high">
+
+                <div class="event-content">
+
+                    <h3>Photography Contest</h3>
+
+                    <p>
+                        Capture everyday moments and turn
+                        them into meaningful photographs.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="event">
+
+                <img
+                    src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=75"
+                    alt="Cinema and film screening"
+                    width="600"
+                    height="400"
+                    loading="lazy">
+
+                <div class="event-content">
+
+                    <h3>Short Film Screening</h3>
+
+                    <p>
+                        Showcase original films and
+                        share stories through cinema.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="event">
+
+                <img
+                    src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=600&q=75"
+                    alt="Video camera production"
+                    width="600"
+                    height="400"
+                    loading="lazy">
+
+                <div class="event-content">
+
+                    <h3>Video Making Workshop</h3>
+
+                    <p>
+                        Learn basic filmmaking,
+                        camera handling and editing.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Event Details -->
+
+    <section id="details">
+
+        <h2 class="section-title">Event Information</h2>
+
+        <div class="details">
+
+            <p><strong>Date:</strong> 20 December 2026</p>
+
+            <p><strong>Venue:</strong> College Auditorium</p>
+
+            <p><strong>Time:</strong> 10:00 AM onwards</p>
+
+            <p>
+                Bring your creativity and be a part
+                of our campus film festival.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>FrameFest 2026</h3>
+
+        <p>Celebrating Creativity Through Every Frame.</p>
+
+        <p>Organized by the College Creative Society.</p>
+
+        <p>© 2026 FrameFest. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
