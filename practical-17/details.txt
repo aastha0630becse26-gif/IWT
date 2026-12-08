@@ -1,0 +1,99 @@
+PRACTICAL: Develop a Travel Website Using CSS Transforms, Transitions, and Keyframe Animations
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create an interactive travel website using HTML and CSS while demonstrating transforms, transitions, hover effects, and keyframe animations.
+
+Description:
+A travel website named "Travel Explorer" was developed using HTML and CSS. The webpage showcases popular travel destinations and uses animation effects to enhance user interaction. CSS transforms, transitions, and keyframe animations were applied to images, buttons, cards, headings, and icons to create an engaging user experience.
+
+Features Included:
+1. Attractive travel-themed homepage.
+2. Navigation bar with hover effects.
+3. Destination cards displaying travel locations.
+4. Interactive image zoom effects.
+5. Animated website heading.
+6. Animated airplane icon.
+7. Button hover and scaling effects.
+8. Card hover animation.
+9. Smooth transitions for user interactions.
+10. Footer section with travel information.
+
+CSS Features Used:
+• CSS Transforms
+• CSS Transitions
+• CSS Animations
+• Hover Effects
+• Flexbox Layout
+• Responsive Design
+
+Transforms Used:
+• translateY()
+• translateX()
+• scale()
+
+Transitions Used:
+• transition: transform
+• transition: background-color
+• transition: color
+
+Keyframe Animations Used:
+1. heading
+   - Creates fade-in and slide-down effect for the main heading.
+
+2. fly
+   - Animates the airplane icon from left to right continuously.
+
+CSS Properties Used:
+• animation
+• @keyframes
+• transform
+• transition
+• background-color
+• color
+• padding
+• margin
+• border-radius
+• display
+• flex-wrap
+• justify-content
+• object-fit
+• text-align
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- style
+- body
+- header
+- nav
+- div
+- span
+- img
+- h1
+- h2
+- h3
+- p
+- a
+- button
+- footer
+
+Concepts Demonstrated:
+• CSS Transforms
+• CSS Transitions
+• CSS Keyframe Animations
+• Hover Effects
+• Interactive Web Design
+• Flexbox Layout
+• Travel Website Design
+• User Experience Enhancement
+
+Output:
+The webpage successfully displays a travel website where headings animate on page load, cards move upward on hover, images zoom smoothly, buttons change appearance interactively, and the airplane icon continuously moves using keyframe animation.
+
+Conclusion:
+This practical helped in understanding CSS transforms, transitions, and keyframe animations. It demonstrated how animation effects can make webpages more attractive, interactive, and engaging while improving the overall user experience.
