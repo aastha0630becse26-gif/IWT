@@ -1,0 +1,92 @@
+PRACTICAL: Develop a Responsive Environmental Awareness Website Using HTML and CSS
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive environmental awareness website using HTML and CSS that promotes eco-friendly activities and student participation in sustainability initiatives.
+
+Description:
+A website named "GreenSteps" was developed to encourage students to participate in environmental conservation activities. The website provides information about the initiative, its activities, and allows users to join the program through an online registration form. CSS was used to create an attractive, responsive, and user-friendly design.
+
+Features Included:
+1. Responsive header with navigation menu.
+2. Hero section introducing the GreenSteps initiative.
+3. About section explaining the purpose of the campaign.
+4. Activity cards highlighting environmental programs.
+5. Student registration form for participation.
+6. Interactive buttons and hover effects.
+7. Responsive design using media queries.
+8. Contact information in the footer.
+9. Clean and organized layout.
+10. Mobile-friendly user interface.
+
+CSS Selectors Used:
+• Universal Selector (*)
+• Element Selector (body, header, nav, section, footer)
+• Class Selector (.hero, .activities, .card, .join, .btn)
+• Descendant Selector (nav a, .card h3)
+
+CSS Properties Used:
+• display: flex
+• justify-content
+• flex-wrap
+• background-color
+• color
+• padding
+• margin
+• border
+• border-radius
+• text-align
+• transition
+• transform
+• width
+• max-width
+• line-height
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- style
+- body
+- header
+- nav
+- main
+- section
+- div
+- form
+- label
+- input
+- button
+- h1
+- h2
+- h3
+- p
+- a
+- footer
+
+Concepts Demonstrated:
+• Responsive Web Design
+• CSS Flexbox
+• Navigation Design
+• Form Design
+• Environmental Awareness Website
+• Hover Effects
+• Media Queries
+• Layout Management
+• User Interface Design
+
+Responsive Features:
+• Header adjusts vertically on small screens.
+• Navigation links reorganize for mobile devices.
+• Activity cards stack vertically on smaller screens.
+• Section spacing adapts according to screen size.
+• Typography scales for better readability.
+
+Output:
+The webpage successfully displays an environmental awareness platform with information about GreenSteps, activity cards, participation form, and contact details. The website remains fully functional and visually appealing across desktops, tablets, and mobile devices.
+
+Conclusion:
+This practical helped in understanding responsive web design using HTML and CSS. It demonstrated how Flexbox, forms, media queries, and interactive elements can be combined to create an engaging and user-friendly environmental awareness website.
