@@ -1,0 +1,58 @@
+
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Program: 
+Experiment No. 1.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Theory:
+Client–Server Architecture is a network model in which two main components, the client and the server, communicate with each other to exchange data and services.
+Client: The client is the device or application that sends requests to the server. For example, a web browser such as Google Chrome.
+Server: The server is a computer or software that receives client requests, processes them, and sends back the required response.
+HTTP (Hyper Text Transfer Protocol): HTTP is an application-layer protocol used for communication between a client and a web server.
+Request: An HTTP request is sent by the client to the server to access a resource. It contains a method, URL, headers, and sometimes a body.
+Response: The server sends an HTTP response containing a status code, headers, and the requested data or resource.
+Working of Client–Server Architecture
+The communication takes place in the following steps:
+The user enters a URL in the web browser.
+The browser (client) sends an HTTP request to the web server.
+The server receives and processes the request.
+The server generates an HTTP response.
+The response is sent back to the browser.
+The browser displays the requested webpage to the user.
+HTTP Request Methods
+GET: Used to retrieve data from the server.
+POST: Used to send data to the server.
+PUT: Used to update an existing resource.
+DELETE: Used to delete a resource.
+HTTP Response Status Codes
+Status Code
+Meaning
+200
+OK – Request successful
+201
+Created – Resource created successfully
+301
+Moved Permanently
+400
+Bad Request
+401
+Unauthorized
+403
+Forbidden
+404
+Not Found
+500
+Internal Server Error
+
+Browser Developer Tools
+Browser Developer Tools are built-in tools available in browsers like Google Chrome that help developers inspect and debug websites.
+The Network Tab is used to observe HTTP requests and responses exchanged between the browser and server.
+It provides information such as:
+Request URL
+Request Method (GET, POST, etc.)
+Status Code
+Request Headers
+Response Headers
+Response Data
+Loading Time
+
+
