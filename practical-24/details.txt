@@ -1,0 +1,109 @@
+PRACTICAL: Develop a Responsive Student Learning Platform Using Bootstrap and HTML
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive student learning platform using HTML, CSS, and Bootstrap components such as Navbar, Cards, Forms, Buttons, Grid System, and Containers.
+
+Description:
+A website named "SkillSphere" was developed as a student learning platform. The platform encourages students to explore new skills, improve creativity, develop communication abilities, and engage in practical learning activities. Bootstrap components and custom CSS styling were used to build a modern, responsive, and visually appealing interface.
+
+Features Included:
+1. Responsive Bootstrap navigation bar.
+2. Hero section with background image and call-to-action button.
+3. About section describing the platform.
+4. Skills section displaying learning categories.
+5. Technology, Creativity, and Communication learning cards.
+6. Contact form for user interaction.
+7. Bootstrap grid system for responsive layouts.
+8. Custom buttons with hover effects.
+9. Mobile-friendly design using media queries.
+10. Footer section with branding information.
+
+Bootstrap Components Used:
+• Navbar
+• Navbar Toggler
+• Container
+• Grid System
+• Cards
+• Forms
+• Buttons
+• Typography Utilities
+• Responsive Layout Utilities
+
+Bootstrap Classes Used:
+• navbar
+• navbar-expand-lg
+• navbar-dark
+• navbar-brand
+• nav-item
+• nav-link
+• container
+• row
+• col-md-4
+• col-md-7
+• collapse
+• navbar-collapse
+• card
+• card-body
+• card-img-top
+• shadow-sm
+• h-100
+• btn
+• text-center
+• lead
+• py-5
+• mt-3
+• mb-3
+• g-4
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- link
+- style
+- body
+- nav
+- section
+- div
+- img
+- form
+- input
+- textarea
+- button
+- h1
+- h2
+- h4
+- p
+- ul
+- li
+- a
+- footer
+- script
+
+Concepts Demonstrated:
+• Bootstrap Framework
+• Responsive Navigation Bar
+• Bootstrap Grid System
+• Card Components
+• Form Design
+• Background Images
+• Responsive Web Design
+• Mobile-First Design
+• User Interface Design
+
+Responsive Features:
+• Navigation bar collapses on smaller devices.
+• Hero section adjusts according to screen size.
+• Bootstrap grid automatically reorganizes content.
+• Cards remain responsive on tablets and mobile phones.
+• Typography scales for better readability.
+
+Output:
+The webpage successfully displays a responsive student learning platform featuring a navigation bar, hero section, learning categories, contact form, and footer. The layout automatically adapts to different screen sizes using Bootstrap and CSS.
+
+Conclusion:
+This practical helped in understanding the implementation of Bootstrap components such as Navbar, Cards, Forms, Buttons, and Grid System. It also demonstrated how responsive web design techniques can be used to create modern, professional, and user-friendly educational websites.
