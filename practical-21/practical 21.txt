@@ -1,0 +1,88 @@
+PRACTICAL: Develop a Responsive College Film Festival Website Using HTML and CSS
+
+Name: Aastha Garg
+Course: B.Tech Computer Science Engineering
+University: Chitkara University, Punjab
+
+Objective:
+To create a responsive college film festival website using HTML and CSS that showcases event information, galleries, and festival highlights.
+
+Description:
+A website named "FrameFest" was developed for a college photography and film festival. The website provides information about festival events, photography contests, short film screenings, video-making workshops, and event schedules. CSS Flexbox and Responsive Design techniques were used to ensure a visually appealing and user-friendly interface across different devices.
+
+Features Included:
+1. Responsive header with navigation menu.
+2. Hero section introducing the film festival.
+3. Event highlights section with image gallery.
+4. Photography contest information.
+5. Short film screening details.
+6. Video-making workshop section.
+7. Event information area with date, venue, and timing.
+8. Interactive buttons and hover effects.
+9. Responsive image gallery using Flexbox.
+10. Footer section with festival details.
+
+CSS Selectors Used:
+• Universal Selector (*)
+• Element Selector (body, header, nav, section, footer)
+• Class Selector (.hero, .gallery, .event, .details, .btn)
+• Descendant Selector (.event img, .event-content)
+
+CSS Properties Used:
+• display: flex
+• flex-wrap
+• justify-content
+• background-color
+• color
+• padding
+• margin
+• border-radius
+• overflow
+• object-fit
+• text-align
+• max-width
+• transition
+• line-height
+
+HTML Elements Used:
+- <!DOCTYPE html>
+- html
+- head
+- style
+- body
+- header
+- nav
+- section
+- div
+- img
+- h1
+- h2
+- h3
+- p
+- a
+- strong
+- footer
+
+Concepts Demonstrated:
+• Responsive Web Design
+• Flexbox Layout
+• Image Gallery Design
+• Navigation Menu
+• Hero Section Design
+• Hover Effects
+• Media Queries
+• Event Website Development
+• Content Organization
+
+Responsive Features:
+• Header layout changes for smaller screens.
+• Navigation links automatically wrap on mobile devices.
+• Event gallery changes from multi-column to single-column layout.
+• Images resize appropriately for different screen sizes.
+• Text scales for better readability on mobile devices.
+
+Output:
+The webpage successfully displays a complete film festival website featuring festival highlights, event galleries, workshop details, event schedules, and responsive navigation. The design adapts smoothly across desktop, tablet, and mobile devices.
+
+Conclusion:
+This practical helped in understanding responsive web design using CSS Flexbox and Media Queries. It demonstrated how event and festival websites can be structured using modern HTML and CSS techniques to provide an engaging and visually appealing user experience.
